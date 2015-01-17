@@ -1,0 +1,3 @@
+Welcome to the AIE-AI-Example-s- wiki!
+
+This project is to show two versions of AI, Logic tree and Fuzzy logic.There are two characters that demonstrate these AI's a Matador(Yellow cube) and a Bull(Red Cube). The Bull runs after the Matador and the Matador dodges when the bull gets close (Fuzzy logic). The matador then runs to its next way point and waits for the bull to charge again. Meanwhile the Bull just missing the Matador then stops just past his target like it would in life and then if he and the Matador is at their way points the bull charges again (Logic tree).
